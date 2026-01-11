@@ -1,0 +1,16 @@
+# YOLO Keypoint 数据集配置
+# 用法: yolo pose train data=dataset.yaml model=yolov8n-pose.pt
+
+path: ./data  # 数据集根目录
+train: images/train
+val: images/val
+
+# 关键点定义
+kpt_shape: [4, 3]  # 4个关键点，每个点3个值 (x, y, visible)
+
+# 类别
+names:
+  0: chip
+
+# 关键点名称（可选，用于可视化）
+# flip_idx: [1, 0, 3, 2]  # 水平翻转时的对应关系 TL<->TR, BL<->BR

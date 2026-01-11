@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Debug images
+dbg_*.png
+rectified_*.png
+
+# Data files (too large)
+*.pdparams
+*.pth
+*.pt
+*.onnx
+lcsc_images/
+paddle-ocr/
+
+# Temp files
+*.tmp
+*.log
+1.txt
+2.txt
+
+# OS
+.DS_Store
+Thumbs.db
